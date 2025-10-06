@@ -113,7 +113,7 @@ function CourseDetails() {
           <p className='text-gray-500'>({courseData.courseRating.length} {courseData.courseRating.length > 1 ? 'Ratings' : 'Rating'}) </p>
           <p className='text-green-700'>{courseData.enrolledStudents.length} { courseData.enrolledStudents.length > 1 ? 'Students' : 'Student'}</p>
         </div>
-        <p className='text-sm'>Course by <span className='text-green-700 underline'>{courseData.mentor.name} </span></p>
+        <p className='text-sm'>Course by <span className='text-green-700 underline'>{courseData?.mentor?.name} </span></p>
         <div className='pt-8 text-gray-800'>
           <h2 className='text-xl font-semibold'>Course Structure</h2>
           <div className='pt-5'>

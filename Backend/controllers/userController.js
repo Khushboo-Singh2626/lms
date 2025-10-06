@@ -38,7 +38,7 @@ export const userEnrolledCourses = async (req, res) => {
     } catch (error) {
         res.json({
             success: false,
-            message: error.message
+            message: "No enrolled courses Yet."
         })
     }
 }
