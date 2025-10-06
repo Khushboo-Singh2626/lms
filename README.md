@@ -18,11 +18,6 @@ NovaLMS is a fully functional, full-stack **Learning Management System** built w
 
 ---
 
-## 📸 Preview
-
-(https://github.com/theakshit009/NovaLMS/issues/1#issue-3285575196)
-
----
 
 ## 🛠️ Tech Stack
 
@@ -54,7 +49,7 @@ NovaLMS/
 
 1. Clone the Repo
    ```bash
-   git clone https://github.com/theakshit009/NovaLMS
+   git clone https://github.com/ayushsingh4981/novalms.git
    cd NovaLMS
    ```
 2. Set Up Backend
@@ -86,7 +81,7 @@ NovaLMS/
 
 
 ## 🌐 Live Demo
-🎯 Deployed Link https://nova-lms-frontrend.vercel.app/
+🎯 Deployed Link novalms-three.vercel.app
 
 ---
 
@@ -96,7 +91,6 @@ Feel free to fork the repo and submit a PR.
 
 ---
 
-## Built with ❤️ by Akshit Panchal
 
 
 
