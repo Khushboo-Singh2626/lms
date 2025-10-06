@@ -2,7 +2,6 @@ import express from 'express'
 import { addUserRating, getUserCourseProgress, getUserData, purchaseCourse, updateUserCourseProgress, userEnrolledCourses } from '../controllers/userController.js'
 
 const usertRouter = express.Router()
-
 usertRouter.get('/data', getUserData)
 usertRouter.get('/enrolled-courses', userEnrolledCourses)
 usertRouter.post('/purchase', purchaseCourse)

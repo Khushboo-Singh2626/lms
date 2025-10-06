@@ -6,10 +6,8 @@ import { CourseProgress } from "../models/courseProgress.js"
 
 export const getUserData = async (req, res) => {
     try {
-        const userId = req.auth.userId;
-
+        const {userId} = req.auth();
         const user = await User.findById(userId);
-
         if (!user) {
         return res.status(404).json({
             success: false,
@@ -31,7 +29,7 @@ export const getUserData = async (req, res) => {
 
 export const userEnrolledCourses = async (req, res) => {
     try {
-        const userId = req.auth.userId
+        const {userId} = req.auth()
         const userData = await User.findById(userId).populate('enrolledCourses')
         res.json({
             success: true,

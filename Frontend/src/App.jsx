@@ -38,6 +38,7 @@ function App() {
           <Route path='my-course' element={<MyCourses />} />
           <Route path='students-enrolled' element={<StudentsEnrolled />} /> 
         </Route>
+        
       </Routes>
     </div>
   )
